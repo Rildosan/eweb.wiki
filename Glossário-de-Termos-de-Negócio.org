@@ -1,0 +1,4 @@
+Cliente - Pessoa que comprou o produto
+Lead (Visitante) - Pessoa que tem interesse em comprar o produto, mas não efetuou a compra.
+Prospect - Pessoa com potencial para comprar o produto, mas não efetuou a compra.
+Promotor - Pessoa que indicação e/ou recomendação do produto através da internet e redes sociais 
