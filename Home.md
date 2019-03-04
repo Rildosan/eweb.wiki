@@ -7,3 +7,11 @@ Welcome to the eweb wiki!
 * Regras de Negócio
 * Business Case
 * Canvas do Modelo de Negócio
+
+**Conteúdo da Documentação de Pessoas**
+
+* Mapa de Usuários
+* Mapa de Personas
+* Mapa de Empatia
+* Mapa de Partes Interessadas
+
