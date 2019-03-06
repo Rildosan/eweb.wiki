@@ -6,7 +6,7 @@
 * [Requisitos de Negócio](https://github.com/Rildosan/eweb/tree/master/rn)
 * Regras de Negócio
 * Business Case
-* Canvas do Modelo de Negócio
+* [Canvas do Modelo de Negócio](https://github.com/Rildosan/eweb/wiki/Canvas-do-Modelo-de-Neg%C3%B3cio)
 
 **Conteúdo da Documentação de Pessoas:**
 
